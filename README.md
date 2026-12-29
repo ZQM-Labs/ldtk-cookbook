@@ -2,6 +2,11 @@
 
 Practical, testable patterns for building data-driven 2D game levels with [LDtk](https://ldtk.io/), from level structure and entity contracts to export validation and runtime integration.
 
+
+## Purpose and scope
+
+Practical, testable patterns for building data-driven 2D game levels with LDtk, from level structure and entity contracts to export validation and runtime integration. The current fixture and validator are deliberately narrow and do not establish full editor-export or runtime compatibility.
+
 ## Status
 
 **Status:** first contract-tested scaffold. The checked-in JSON is a deliberately minimal LDtk-shaped export fixture, not a claim that a project was opened, saved, or exported by the LDtk editor. Validate real editor exports before relying on the schema in production.
