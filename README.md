@@ -35,6 +35,11 @@ console.log('Level contract valid');
 NODE
 ```
 
+## Guides
+
+- [Installation and first verification](docs/installation.md) — install the LDtk editor and Node.js, verify the validator against the fixture, then against a real editor export.
+- [Entity contracts and export validation](docs/entity-contracts-and-export-validation.md) — identifier, bounds, and typed-field rules; where the contract stops; and release checks.
+
 ## Examples / Patterns
 
 - `examples/01-first-level/level-contract.json` — a small level with two stable checkpoint IDs and explicit manual-fallback fields.
